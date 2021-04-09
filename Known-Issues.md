@@ -1,0 +1,1 @@
+1. Leaderboard is erased between runs. 
